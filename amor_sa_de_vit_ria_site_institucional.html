@@ -1,0 +1,1123 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amor Saúde Vitória | Clínica Odontológica e Médica Santa Cecília - Vitória/ES</title>
+    <meta name="description" content="Amor Saúde Vitória — Clínica Odontológica e Médica Santa Cecília LTDA (CNPJ 08.454.443/0001-64). Consultas médicas, odontologia, exames complementares, ECG/EEG, diagnóstico por imagem, laboratório, nutrição e acupuntura na Praia do Suá, Vitória - ES.">
+
+    <!-- Google Fonts: Plus Jakarta Sans & Lora -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        saude: {
+                            navy: '#0B2545',
+                            navyDeep: '#07192E',
+                            teal: '#0E7C7B',
+                            tealLight: '#149B9A',
+                            surface: '#F7FAFC',
+                            card: '#FFFFFF',
+                            border: '#DCE6EE',
+                            ink: '#132238',
+                            muted: '#52657A',
+                            amber: '#C98A2E',
+                            amberSoft: '#FDF6E7'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Lora"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #F7FAFC;
+            color: #132238;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow-x: hidden;
+        }
+
+        .hero-clinical {
+            background:
+                radial-gradient(circle at 85% 18%, rgba(20, 155, 154, 0.22) 0%, transparent 45%),
+                radial-gradient(circle at 12% 85%, rgba(201, 138, 46, 0.14) 0%, transparent 42%),
+                linear-gradient(135deg, #07192E 0%, #0B2545 58%, #0D3852 100%);
+        }
+
+        .gold-accent-text {
+            color: #E7B662;
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Scrollbar discreta */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #EDF2F7;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #9FB3C8;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #0E7C7B;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-saude-teal selection:text-white">
+
+    <!-- ==================== CABEÇALHO / NAVEGAÇÃO FIXA ==================== -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-saude-border shadow-sm transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+
+                <!-- Identidade da Clínica -->
+                <a href="#inicio" class="flex items-center gap-3 group focus:outline-none">
+                    <div class="w-11 h-11 rounded-xl bg-saude-navy flex items-center justify-center text-white shadow-sm group-hover:bg-saude-teal transition-colors">
+                        <!-- Emblema Médico / Odontológico SVG -->
+                        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 21s-7-4.5-9.33-8.5C.84 9.38 2.66 5 6.8 5c2.17 0 3.83 1.07 5.2 2.6C13.37 6.07 15.03 5 17.2 5c4.14 0 5.96 4.38 4.13 7.5C19 16.5 12 21 12 21z"/>
+                            <path d="M12 9v6M9 12h6" class="text-saude-amber" stroke="currentColor"/>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-serif text-base sm:text-lg font-bold text-saude-navy leading-tight">Amor Saúde Vitória</span>
+                        <span class="text-[11px] font-semibold tracking-wider text-saude-teal uppercase">Clínica Santa Cecília</span>
+                    </div>
+                </a>
+
+                <!-- Navegação Desktop -->
+                <nav class="hidden lg:flex items-center gap-7">
+                    <a href="#inicio" class="text-sm font-medium text-saude-ink hover:text-saude-teal transition-colors">Início</a>
+                    <a href="#sobre" class="text-sm font-medium text-saude-ink hover:text-saude-teal transition-colors">A Clínica</a>
+                    <a href="#especialidades" class="text-sm font-medium text-saude-ink hover:text-saude-teal transition-colors">Especialidades &amp; Exames</a>
+                    <a href="#qualidade" class="text-sm font-medium text-saude-ink hover:text-saude-teal transition-colors">Qualidade Assistencial</a>
+                    <a href="#contato" class="text-sm font-medium text-saude-ink hover:text-saude-teal transition-colors">Contato &amp; Localização</a>
+                </nav>
+
+                <!-- Botão CTA + Menu Mobile -->
+                <div class="flex items-center gap-3">
+                    <button onclick="openBookingModal()" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-saude-teal hover:bg-saude-tealLight text-white font-semibold text-sm shadow-sm transition-all cursor-pointer">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                            <rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
+                        </svg>
+                        <span>Solicitar Agendamento</span>
+                    </button>
+
+                    <button id="mobile-menu-btn" aria-label="Abrir Menu de Navegação" class="lg:hidden p-2.5 rounded-xl bg-saude-surface border border-saude-border text-saude-navy hover:border-saude-teal transition-colors">
+                        <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                        <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menu Mobile -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-saude-border px-4 pt-2 pb-6 space-y-1.5 shadow-lg">
+            <a href="#inicio" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-sm font-medium text-saude-ink hover:bg-saude-surface hover:text-saude-teal">Início</a>
+            <a href="#sobre" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-sm font-medium text-saude-ink hover:bg-saude-surface hover:text-saude-teal">A Clínica</a>
+            <a href="#especialidades" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-sm font-medium text-saude-ink hover:bg-saude-surface hover:text-saude-teal">Especialidades &amp; Exames</a>
+            <a href="#qualidade" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-sm font-medium text-saude-ink hover:bg-saude-surface hover:text-saude-teal">Qualidade Assistencial</a>
+            <a href="#contato" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-sm font-medium text-saude-ink hover:bg-saude-surface hover:text-saude-teal">Contato &amp; Localização</a>
+            <div class="pt-3 px-1">
+                <button onclick="closeMobileMenu(); openBookingModal();" class="w-full py-3.5 rounded-xl bg-saude-teal hover:bg-saude-tealLight text-white font-semibold text-sm shadow-sm flex items-center justify-center gap-2">
+                    <span>Solicitar Agendamento</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== SEÇÃO HERO ==================== -->
+    <section id="inicio" class="hero-clinical pt-32 pb-20 lg:pt-40 lg:pb-28 text-white relative overflow-hidden">
+        <!-- Detalhe geométrico decorativo sutil -->
+        <div class="absolute -right-24 top-20 w-96 h-96 rounded-full bg-saude-teal/10 blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+                <!-- Conteúdo Principal -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/15 backdrop-blur-sm">
+                        <span class="w-2 h-2 rounded-full bg-saude-amber"></span>
+                        <span class="text-xs font-semibold tracking-wider uppercase text-white/95">PRAIA DO SUÁ • VITÓRIA - ES</span>
+                    </div>
+
+                    <h1 class="font-serif text-3xl sm:text-5xl lg:text-[3.25rem] font-bold leading-[1.16] text-white">
+                        Saúde Médica, Odontológica e Diagnósticos com <span class="gold-accent-text italic">Cuidado Humano.</span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-slate-200 max-w-2xl leading-relaxed">
+                        A <strong class="text-white font-semibold">Amor Saúde Vitória — Clínica Odontológica e Médica Santa Cecília</strong> reúne consultas ambulatoriais, odontologia, exames complementares, ECG/EEG, diagnóstico por imagem sem radiação ionizante, laboratório clínico, nutrição e acupuntura em um único endereço acolhedor.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+                        <button onclick="openBookingModal()" class="px-7 py-4 rounded-xl bg-saude-teal hover:bg-saude-tealLight text-white font-bold text-base shadow-lg shadow-black/25 transition-all flex items-center justify-center gap-2.5 cursor-pointer">
+                            <span>Solicitar Agendamento</span>
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                            </svg>
+                        </button>
+                        <a href="#especialidades" class="px-7 py-4 rounded-xl bg-white/10 hover:bg-white/15 border border-white/25 text-white font-semibold text-base transition-all flex items-center justify-center gap-2">
+                            <span>Ver Especialidades e Exames</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card Institucional de Resumo -->
+                <div class="lg:col-span-5">
+                    <div class="rounded-2xl bg-white/95 text-saude-ink p-7 sm:p-8 shadow-2xl border border-white/40">
+                        <div class="flex items-center justify-between border-b border-saude-border pb-4 mb-5">
+                            <div>
+                                <span class="text-[11px] font-bold uppercase tracking-widest text-saude-teal">Atendimento Integrado</span>
+                                <h2 class="font-serif text-xl sm:text-2xl font-bold text-saude-navy mt-0.5">Clínica Santa Cecília</h2>
+                            </div>
+                            <div class="w-11 h-11 rounded-xl bg-saude-amberSoft border border-saude-amber/30 flex items-center justify-center text-saude-amber shrink-0">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <ul class="space-y-3.5 text-sm text-saude-muted">
+                            <li class="flex items-start gap-3">
+                                <span class="w-2 h-2 rounded-full bg-saude-teal mt-1.5 shrink-0"></span>
+                                <span><strong class="text-saude-ink">Consultas e Odontologia:</strong> atendimento ambulatorial e saúde bucal preventiva e restauradora.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-2 h-2 rounded-full bg-saude-teal mt-1.5 shrink-0"></span>
+                                <span><strong class="text-saude-ink">Diagnósticos e Análises:</strong> exames complementares, ECG/EEG, imagem sem radiação ionizante e laboratório clínico.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-2 h-2 rounded-full bg-saude-amber mt-1.5 shrink-0"></span>
+                                <span><strong class="text-saude-ink">Endereço na Praia do Suá:</strong> Rua Desembargador Ferreira Coelho, 305, Loja 01 — Vitória/ES.</span>
+                            </li>
+                        </ul>
+
+                        <div class="mt-6 pt-4 border-t border-saude-border flex flex-wrap items-center justify-between gap-2 text-xs text-saude-muted">
+                            <span>Tel: <strong class="text-saude-navy">(27) 3345-8388</strong></span>
+                            <span class="px-2.5 py-1 rounded-md bg-saude-surface text-saude-teal font-semibold">Desde 10/11/2006</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3 Cards Informativos Rápidos -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mt-14 lg:mt-16">
+                <div class="reveal p-6 rounded-2xl bg-white/10 backdrop-blur-md border border-white/15 flex items-start gap-4">
+                    <div class="w-11 h-11 rounded-xl bg-saude-teal/25 border border-saude-teal/40 flex items-center justify-center text-teal-200 shrink-0">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="font-serif text-lg font-bold text-white">Quase Duas Décadas em Vitória</h3>
+                        <p class="text-sm text-slate-200 mt-1">Em atividade contínua desde 10/11/2006 com responsabilidade e proximidade com as famílias capixabas.</p>
+                    </div>
+                </div>
+
+                <div class="reveal p-6 rounded-2xl bg-white/10 backdrop-blur-md border border-white/15 flex items-start gap-4">
+                    <div class="w-11 h-11 rounded-xl bg-saude-teal/25 border border-saude-teal/40 flex items-center justify-center text-teal-200 shrink-0">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="font-serif text-lg font-bold text-white">Consultas, Exames e Terapias</h3>
+                        <p class="text-sm text-slate-200 mt-1">Atendimento médico, odontológico, exames diagnósticos, laboratório clínico, nutrição e acupuntura.</p>
+                    </div>
+                </div>
+
+                <div class="reveal p-6 rounded-2xl bg-white/10 backdrop-blur-md border border-white/15 flex items-start gap-4">
+                    <div class="w-11 h-11 rounded-xl bg-saude-amber/20 border border-saude-amber/40 flex items-center justify-center text-saude-amber shrink-0">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="font-serif text-lg font-bold text-white">Praia do Suá • Vitória - ES</h3>
+                        <p class="text-sm text-slate-200 mt-1">Rua Desembargador Ferreira Coelho, 305, Loja 01 — acesso prático e receptivo.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SEÇÃO SOBRE A CLÍNICA ==================== -->
+    <section id="sobre" class="py-20 lg:py-24 bg-white border-b border-saude-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+                <!-- Texto Institucional -->
+                <div class="lg:col-span-6 space-y-5 reveal">
+                    <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-saude-teal">Sobre a Clínica</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-saude-navy leading-tight">
+                        Quase duas décadas cuidando da saúde em <span class="text-saude-teal">Vitória / ES.</span>
+                    </h2>
+
+                    <p class="text-saude-muted text-base leading-relaxed">
+                        Ativa desde <strong class="text-saude-ink font-semibold">10 de novembro de 2006</strong>, a <strong class="text-saude-ink font-semibold">Amor Saúde Vitória — Clínica Odontológica e Médica Santa Cecília LTDA</strong> (CNPJ 08.454.443/0001-64) construiu uma trajetória sólida na <strong class="text-saude-ink font-semibold">Praia do Suá, em Vitória - ES</strong>, pautada pela escuta atenta, resolutividade clínica e respeito ao bem-estar de cada paciente.
+                    </p>
+
+                    <p class="text-saude-muted text-base leading-relaxed">
+                        Nossa estrutura foi concebida para facilitar o acompanhamento integral da saúde em um só lugar: unindo assistência odontológica e consultas médicas ambulatoriais a exames complementares, eletrocardiograma e eletroencefalograma, métodos de diagnóstico por imagem sem radiação ionizante, análises laboratoriais clínicas, orientação nutricional e acupuntura.
+                    </p>
+
+                    <div class="pt-4 grid grid-cols-3 gap-4 border-t border-saude-border">
+                        <div>
+                            <span class="block font-serif text-2xl font-bold text-saude-navy">2006</span>
+                            <span class="text-xs text-saude-muted font-medium">Início das atividades</span>
+                        </div>
+                        <div>
+                            <span class="block font-serif text-2xl font-bold text-saude-teal">Multidisciplinar</span>
+                            <span class="text-xs text-saude-muted font-medium">Saúde e diagnóstico</span>
+                        </div>
+                        <div>
+                            <span class="block font-serif text-2xl font-bold text-saude-amber">Praia do Suá</span>
+                            <span class="text-xs text-saude-muted font-medium">Vitória • Espírito Santo</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pilares Institucionais -->
+                <div class="lg:col-span-6 space-y-4 reveal">
+                    <div class="p-6 rounded-2xl bg-saude-surface border border-saude-border hover:border-saude-teal/50 transition-all">
+                        <h3 class="font-serif text-xl font-bold text-saude-navy">Acolhimento e Clareza em Cada Consulta</h3>
+                        <p class="text-sm text-saude-muted mt-2 leading-relaxed">
+                            Ambiente organizado e sereno para que adultos, idosos e famílias se sintam seguros desde a recepção até a orientação clínica e o acompanhamento de exames.
+                        </p>
+                    </div>
+
+                    <div class="p-6 rounded-2xl bg-saude-surface border border-saude-border hover:border-saude-teal/50 transition-all">
+                        <h3 class="font-serif text-xl font-bold text-saude-navy">Integração Entre Cuidado Clínico e Diagnóstico</h3>
+                        <p class="text-sm text-saude-muted mt-2 leading-relaxed">
+                            A proximidade entre consultas médicas, odontologia, exames complementares, ECG/EEG, imagem sem radiação ionizante e laboratório clínico agiliza a jornada de cuidado.
+                        </p>
+                    </div>
+
+                    <div class="p-6 rounded-2xl bg-saude-surface border border-saude-border hover:border-saude-teal/50 transition-all">
+                        <h3 class="font-serif text-xl font-bold text-saude-navy">Abordagem Preventiva e Complementar</h3>
+                        <p class="text-sm text-saude-muted mt-2 leading-relaxed">
+                            Além do diagnóstico e tratamento convencional, integramos nutrição e acupuntura para apoiar a prevenção, o equilíbrio metabólico e o alívio de quadros dolorosos ou de estresse.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CATÁLOGO DE ESPECIALIDADES E SERVIÇOS ==================== -->
+    <section id="especialidades" class="py-20 lg:py-24 bg-saude-surface border-b border-saude-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- Cabeçalho -->
+            <div class="text-center max-w-3xl mx-auto space-y-3 reveal">
+                <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-saude-teal">Especialidades &amp; Serviços</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-saude-navy">
+                    Atendimento Completo em Saúde e Diagnósticos
+                </h2>
+                <p class="text-saude-muted text-base">
+                    Filtre por categoria para conhecer as áreas de atuação da clínica e iniciar sua solicitação de agendamento.
+                </p>
+            </div>
+
+            <!-- Botões de Filtro -->
+            <div class="flex flex-wrap items-center justify-center gap-2.5 mt-9 mb-11 reveal" id="specialty-filters">
+                <button data-filter="all" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-saude-navy text-white shadow-sm transition-all cursor-pointer">
+                    Todos
+                </button>
+                <button data-filter="odontologia" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-saude-ink border border-saude-border hover:border-saude-teal transition-all cursor-pointer">
+                    Odontologia
+                </button>
+                <button data-filter="consultas" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-saude-ink border border-saude-border hover:border-saude-teal transition-all cursor-pointer">
+                    Consultas Médicas
+                </button>
+                <button data-filter="diagnosticos" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-saude-ink border border-saude-border hover:border-saude-teal transition-all cursor-pointer">
+                    Exames &amp; Diagnósticos
+                </button>
+                <button data-filter="nutricao-terapias" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-saude-ink border border-saude-border hover:border-saude-teal transition-all cursor-pointer">
+                    Nutrição &amp; Terapias
+                </button>
+            </div>
+
+            <!-- Grid de Serviços -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="specialties-grid">
+
+                <!-- 1. Atividade Odontológica -->
+                <article data-category="odontologia" class="specialty-card reveal flex flex-col justify-between p-6 sm:p-7 rounded-2xl bg-white border border-saude-border hover:border-saude-teal/60 shadow-sm transition-all">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="px-3 py-1 rounded-lg bg-saude-teal/10 text-saude-teal text-xs font-bold">Odontologia</span>
+                            <span class="text-xs text-saude-muted font-medium">Saúde Bucal</span>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-saude-navy">Atividade Odontológica</h3>
+                        <p class="text-sm text-saude-muted mt-2.5 leading-relaxed">
+                            Avaliação odontológica completa, prevenção, profilaxia, restaurações estéticas e funcionais e acompanhamento contínuo da saúde oral.
+                        </p>
+                    </div>
+                    <div class="pt-5 mt-5 border-t border-saude-border">
+                        <button onclick="openBookingModal('Atividade Odontológica')" class="w-full py-2.5 px-4 rounded-xl bg-saude-surface hover:bg-saude-teal text-saude-navy hover:text-white border border-saude-border hover:border-saude-teal font-semibold text-sm transition-all flex items-center justify-center gap-2 cursor-pointer">
+                            <span>Solicitar Agendamento</span>
+                            <span>&rarr;</span>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- 2. Consultas Médicas Ambulatoriais -->
+                <article data-category="consultas" class="specialty-card reveal flex flex-col justify-between p-6 sm:p-7 rounded-2xl bg-white border border-saude-border hover:border-saude-teal/60 shadow-sm transition-all">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="px-3 py-1 rounded-lg bg-saude-navy/10 text-saude-navy text-xs font-bold">Consultas Médicas</span>
+                            <span class="text-xs text-saude-muted font-medium">Ambulatorial</span>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-saude-navy">Consultas Médicas Ambulatoriais</h3>
+                        <p class="text-sm text-saude-muted mt-2.5 leading-relaxed">
+                            Atendimento médico ambulatorial focado em diagnóstico clínico, acompanhamento de condições crônicas, check-up preventivo e orientação terapêutica.
+                        </p>
+                    </div>
+                    <div class="pt-5 mt-5 border-t border-saude-border">
+                        <button onclick="openBookingModal('Consultas Médicas Ambulatoriais')" class="w-full py-2.5 px-4 rounded-xl bg-saude-surface hover:bg-saude-teal text-saude-navy hover:text-white border border-saude-border hover:border-saude-teal font-semibold text-sm transition-all flex items-center justify-center gap-2 cursor-pointer">
+                            <span>Solicitar Agendamento</span>
+                            <span>&rarr;</span>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- 3. Exames Complementares -->
+                <article data-category="diagnosticos" class="specialty-card reveal flex flex-col justify-between p-6 sm:p-7 rounded-2xl bg-white border border-saude-border hover:border-saude-teal/60 shadow-sm transition-all">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="px-3 py-1 rounded-lg bg-saude-amberSoft text-saude-amber text-xs font-bold border border-saude-amber/25">Exames &amp; Diagnósticos</span>
+                            <span class="text-xs text-saude-muted font-medium">Apoio Clínico</span>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-saude-navy">Exames Complementares</h3>
+                        <p class="text-sm text-saude-muted mt-2.5 leading-relaxed">
+                            Realização de exames complementares de diagnóstico para apoiar a investigação clínica e o acompanhamento seguro dos tratamentos indicados.
+                        </p>
+                    </div>
+                    <div class="pt-5 mt-5 border-t border-saude-border">
+                        <button onclick="openBookingModal('Exames Complementares')" class="w-full py-2.5 px-4 rounded-xl bg-saude-surface hover:bg-saude-teal text-saude-navy hover:text-white border border-saude-border hover:border-saude-teal font-semibold text-sm transition-all flex items-center justify-center gap-2 cursor-pointer">
+                            <span>Solicitar Agendamento</span>
+                            <span>&rarr;</span>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- 4. Eletrocardiograma (ECG) e Eletroencefalograma (EEG) -->
+                <article data-category="diagnosticos" class="specialty-card reveal flex flex-col justify-between p-6 sm:p-7 rounded-2xl bg-white border border-saude-border hover:border-saude-teal/60 shadow-sm transition-all">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="px-3 py-1 rounded-lg bg-saude-amberSoft text-saude-amber text-xs font-bold border border-saude-amber/25">Exames &amp; Diagnósticos</span>
+                            <span class="text-xs text-saude-muted font-medium">ECG &amp; EEG</span>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-saude-navy">Eletrocardiograma (ECG) e Eletroencefalograma (EEG)</h3>
+                        <p class="text-sm text-saude-muted mt-2.5 leading-relaxed">
+                            Registros da atividade elétrica cardíaca (ECG) e cerebral (EEG) com procedimentos não invasivos e equipe preparada para o conforto do paciente.
+                        </p>
+                    </div>
+                    <div class="pt-5 mt-5 border-t border-saude-border">
+                        <button onclick="openBookingModal('Eletrocardiograma (ECG) e Eletroencefalograma (EEG)')" class="w-full py-2.5 px-4 rounded-xl bg-saude-surface hover:bg-saude-teal text-saude-navy hover:text-white border border-saude-border hover:border-saude-teal font-semibold text-sm transition-all flex items-center justify-center gap-2 cursor-pointer">
+                            <span>Solicitar Agendamento</span>
+                            <span>&rarr;</span>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- 5. Diagnóstico por Imagem Sem Radiação Ionizante -->
+                <article data-category="diagnosticos" class="specialty-card reveal flex flex-col justify-between p-6 sm:p-7 rounded-2xl bg-white border border-saude-border hover:border-saude-teal/60 shadow-sm transition-all">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="px-3 py-1 rounded-lg bg-saude-amberSoft text-saude-amber text-xs font-bold border border-saude-amber/25">Exames &amp; Diagnósticos</span>
+                            <span class="text-xs text-saude-muted font-medium">Sem Radiação Ionizante</span>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-saude-navy">Diagnóstico por Imagem Sem Radiação Ionizante</h3>
+                        <p class="text-sm text-saude-muted mt-2.5 leading-relaxed">
+                            Exames de imagem que dispensam radiação ionizante, oferecendo uma alternativa segura e confortável para avaliação de tecidos e estruturas.
+                        </p>
+                    </div>
+                    <div class="pt-5 mt-5 border-t border-saude-border">
+                        <button onclick="openBookingModal('Diagnóstico por Imagem Sem Radiação Ionizante')" class="w-full py-2.5 px-4 rounded-xl bg-saude-surface hover:bg-saude-teal text-saude-navy hover:text-white border border-saude-border hover:border-saude-teal font-semibold text-sm transition-all flex items-center justify-center gap-2 cursor-pointer">
+                            <span>Solicitar Agendamento</span>
+                            <span>&rarr;</span>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- 6. Laboratório Clínico -->
+                <article data-category="diagnosticos" class="specialty-card reveal flex flex-col justify-between p-6 sm:p-7 rounded-2xl bg-white border border-saude-border hover:border-saude-teal/60 shadow-sm transition-all">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="px-3 py-1 rounded-lg bg-saude-amberSoft text-saude-amber text-xs font-bold border border-saude-amber/25">Exames &amp; Diagnósticos</span>
+                            <span class="text-xs text-saude-muted font-medium">Análises Clínicas</span>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-saude-navy">Laboratório Clínico</h3>
+                        <p class="text-sm text-saude-muted mt-2.5 leading-relaxed">
+                            Coleta e análises laboratoriais clínicas com padronização, rastreabilidade e cuidado na orientação pré-exame para resultados confiáveis.
+                        </p>
+                    </div>
+                    <div class="pt-5 mt-5 border-t border-saude-border">
+                        <button onclick="openBookingModal('Laboratório Clínico')" class="w-full py-2.5 px-4 rounded-xl bg-saude-surface hover:bg-saude-teal text-saude-navy hover:text-white border border-saude-border hover:border-saude-teal font-semibold text-sm transition-all flex items-center justify-center gap-2 cursor-pointer">
+                            <span>Solicitar Agendamento</span>
+                            <span>&rarr;</span>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- 7. Nutrição -->
+                <article data-category="nutricao-terapias" class="specialty-card reveal flex flex-col justify-between p-6 sm:p-7 rounded-2xl bg-white border border-saude-border hover:border-saude-teal/60 shadow-sm transition-all">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="px-3 py-1 rounded-lg bg-saude-teal/10 text-saude-teal text-xs font-bold">Nutrição &amp; Terapias</span>
+                            <span class="text-xs text-saude-muted font-medium">Saúde Nutricional</span>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-saude-navy">Nutrição</h3>
+                        <p class="text-sm text-saude-muted mt-2.5 leading-relaxed">
+                            Avaliação nutricional individualizada e planejamento alimentar equilibrado para promoção da saúde, prevenção e apoio a objetivos clínicos.
+                        </p>
+                    </div>
+                    <div class="pt-5 mt-5 border-t border-saude-border">
+                        <button onclick="openBookingModal('Nutrição')" class="w-full py-2.5 px-4 rounded-xl bg-saude-surface hover:bg-saude-teal text-saude-navy hover:text-white border border-saude-border hover:border-saude-teal font-semibold text-sm transition-all flex items-center justify-center gap-2 cursor-pointer">
+                            <span>Solicitar Agendamento</span>
+                            <span>&rarr;</span>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- 8. Acupuntura -->
+                <article data-category="nutricao-terapias" class="specialty-card reveal flex flex-col justify-between p-6 sm:p-7 rounded-2xl bg-white border border-saude-border hover:border-saude-teal/60 shadow-sm transition-all">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="px-3 py-1 rounded-lg bg-saude-teal/10 text-saude-teal text-xs font-bold">Nutrição &amp; Terapias</span>
+                            <span class="text-xs text-saude-muted font-medium">Terapia Integrativa</span>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-saude-navy">Acupuntura</h3>
+                        <p class="text-sm text-saude-muted mt-2.5 leading-relaxed">
+                            Sessões de acupuntura aplicadas com critérios técnicos e materiais descartáveis, voltadas ao controle da dor, bem-estar e equilíbrio funcional.
+                        </p>
+                    </div>
+                    <div class="pt-5 mt-5 border-t border-saude-border">
+                        <button onclick="openBookingModal('Acupuntura')" class="w-full py-2.5 px-4 rounded-xl bg-saude-surface hover:bg-saude-teal text-saude-navy hover:text-white border border-saude-border hover:border-saude-teal font-semibold text-sm transition-all flex items-center justify-center gap-2 cursor-pointer">
+                            <span>Solicitar Agendamento</span>
+                            <span>&rarr;</span>
+                        </button>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SEÇÃO EXPERIÊNCIA E QUALIDADE ASSISTENCIAL ==================== -->
+    <section id="qualidade" class="py-20 lg:py-24 bg-white border-b border-saude-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+                <div class="lg:col-span-5 space-y-4 reveal">
+                    <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-saude-amber">Experiência &amp; Qualidade Assistencial</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-saude-navy leading-tight">
+                        Compromisso com a segurança, o acolhimento e a clareza.
+                    </h2>
+                    <p class="text-saude-muted text-base leading-relaxed">
+                        Cada etapa do atendimento é pensada para oferecer tranquilidade ao paciente — desde as orientações iniciais sobre preparo de exames até o retorno e o acompanhamento contínuo.
+                    </p>
+                    <div class="pt-2">
+                        <button onclick="openBookingModal()" class="px-6 py-3.5 rounded-xl bg-saude-navy hover:bg-saude-navyDeep text-white font-semibold text-sm transition-all cursor-pointer">
+                            Agendar Avaliação ou Exame
+                        </button>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-5 reveal">
+                    <div class="p-6 rounded-2xl bg-saude-surface border border-saude-border">
+                        <div class="w-10 h-10 rounded-xl bg-saude-teal/15 text-saude-teal flex items-center justify-center font-bold mb-3">01</div>
+                        <h3 class="font-serif text-lg font-bold text-saude-navy">Atendimento Humanizado</h3>
+                        <p class="text-sm text-saude-muted mt-1.5 leading-relaxed">
+                            Escuta cuidadosa e linguagem acessível para esclarecer dúvidas sobre diagnósticos, tratamentos e prevenção.
+                        </p>
+                    </div>
+
+                    <div class="p-6 rounded-2xl bg-saude-surface border border-saude-border">
+                        <div class="w-10 h-10 rounded-xl bg-saude-teal/15 text-saude-teal flex items-center justify-center font-bold mb-3">02</div>
+                        <h3 class="font-serif text-lg font-bold text-saude-navy">Higiene e Biossegurança</h3>
+                        <p class="text-sm text-saude-muted mt-1.5 leading-relaxed">
+                            Protocolos rigorosos de limpeza, esterilização e uso de insumos adequados em todas as áreas clínicas e diagnósticas.
+                        </p>
+                    </div>
+
+                    <div class="p-6 rounded-2xl bg-saude-surface border border-saude-border">
+                        <div class="w-10 h-10 rounded-xl bg-saude-amberSoft text-saude-amber border border-saude-amber/25 flex items-center justify-center font-bold mb-3">03</div>
+                        <h3 class="font-serif text-lg font-bold text-saude-navy">Organização e Pontualidade</h3>
+                        <p class="text-sm text-saude-muted mt-1.5 leading-relaxed">
+                            Solicitação de horário estruturada para reduzir esperas desnecessárias e respeitar a rotina de cada paciente.
+                        </p>
+                    </div>
+
+                    <div class="p-6 rounded-2xl bg-saude-surface border border-saude-border">
+                        <div class="w-10 h-10 rounded-xl bg-saude-amberSoft text-saude-amber border border-saude-amber/25 flex items-center justify-center font-bold mb-3">04</div>
+                        <h3 class="font-serif text-lg font-bold text-saude-navy">Acesso Facilitado em Vitória</h3>
+                        <p class="text-sm text-saude-muted mt-1.5 leading-relaxed">
+                            Localização centralizada na Praia do Suá, na Rua Desembargador Ferreira Coelho, 305, Loja 01.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CONTATO, LOCALIZAÇÃO & SOLICITAÇÃO DE AGENDAMENTO ==================== -->
+    <section id="contato" class="py-20 lg:py-24 bg-saude-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="text-center max-w-3xl mx-auto space-y-3 mb-14 reveal">
+                <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-saude-teal">Contato &amp; Localização</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-saude-navy">
+                    Solicite Seu Agendamento ou Visite Nossa Unidade
+                </h2>
+                <p class="text-saude-muted text-base">
+                    Preencha o formulário para gerar seu protocolo de solicitação de agendamento ou fale com a clínica pelos canais oficiais.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+                <!-- Formulário de Solicitação de Agendamento -->
+                <div class="lg:col-span-7 p-6 sm:p-8 rounded-2xl bg-white border border-saude-border shadow-sm reveal">
+                    <h3 class="font-serif text-2xl font-bold text-saude-navy">Solicitação de Agendamento</h3>
+                    <p class="text-xs sm:text-sm text-saude-muted mt-1 mb-6">
+                        Informe seus dados e a especialidade ou exame desejado para gerar um protocolo de solicitação.
+                    </p>
+
+                    <form id="inline-booking-form" class="space-y-4" novalidate>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="inline-name" class="block text-xs font-semibold uppercase tracking-wider text-saude-muted mb-1.5">Nome do Paciente *</label>
+                                <input type="text" id="inline-name" required placeholder="Ex: Marina Souza" class="w-full px-4 py-3 rounded-xl bg-saude-surface border border-saude-border text-saude-ink placeholder-saude-muted/60 focus:outline-none focus:border-saude-teal text-sm">
+                            </div>
+                            <div>
+                                <label for="inline-phone" class="block text-xs font-semibold uppercase tracking-wider text-saude-muted mb-1.5">Telefone para Contato *</label>
+                                <input type="tel" id="inline-phone" required placeholder="(27) 99999-9999" class="w-full px-4 py-3 rounded-xl bg-saude-surface border border-saude-border text-saude-ink placeholder-saude-muted/60 focus:outline-none focus:border-saude-teal text-sm">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="inline-service" class="block text-xs font-semibold uppercase tracking-wider text-saude-muted mb-1.5">Especialidade, Consulta ou Exame *</label>
+                            <select id="inline-service" required class="w-full px-4 py-3 rounded-xl bg-saude-surface border border-saude-border text-saude-ink focus:outline-none focus:border-saude-teal text-sm">
+                                <option value="Atividade Odontológica">Atividade Odontológica</option>
+                                <option value="Consultas Médicas Ambulatoriais">Consultas Médicas Ambulatoriais</option>
+                                <option value="Exames Complementares">Exames Complementares</option>
+                                <option value="Eletrocardiograma (ECG) e Eletroencefalograma (EEG)">Eletrocardiograma (ECG) e Eletroencefalograma (EEG)</option>
+                                <option value="Diagnóstico por Imagem Sem Radiação Ionizante">Diagnóstico por Imagem Sem Radiação Ionizante</option>
+                                <option value="Laboratório Clínico">Laboratório Clínico</option>
+                                <option value="Nutrição">Nutrição</option>
+                                <option value="Acupuntura">Acupuntura</option>
+                            </select>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="inline-date" class="block text-xs font-semibold uppercase tracking-wider text-saude-muted mb-1.5">Data Preferencial *</label>
+                                <input type="date" id="inline-date" required class="w-full px-4 py-3 rounded-xl bg-saude-surface border border-saude-border text-saude-ink focus:outline-none focus:border-saude-teal text-sm">
+                            </div>
+                            <div>
+                                <label for="inline-shift" class="block text-xs font-semibold uppercase tracking-wider text-saude-muted mb-1.5">Turno Preferencial *</label>
+                                <select id="inline-shift" required class="w-full px-4 py-3 rounded-xl bg-saude-surface border border-saude-border text-saude-ink focus:outline-none focus:border-saude-teal text-sm">
+                                    <option value="Manhã">Manhã</option>
+                                    <option value="Tarde">Tarde</option>
+                                    <option value="Qualquer turno disponível">Qualquer turno disponível</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="inline-notes" class="block text-xs font-semibold uppercase tracking-wider text-saude-muted mb-1.5">Observações (opcional)</label>
+                            <input type="text" id="inline-notes" placeholder="Ex: necessidade de preparo para exame ou preferência de dia" class="w-full px-4 py-3 rounded-xl bg-saude-surface border border-saude-border text-saude-ink placeholder-saude-muted/60 focus:outline-none focus:border-saude-teal text-sm">
+                        </div>
+
+                        <div id="inline-error" class="hidden p-3.5 rounded-xl bg-red-50 border border-red-200 text-red-700 text-xs font-medium"></div>
+
+                        <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                            <button type="button" onclick="handleBookingSubmit('inline')" class="flex-1 py-3.5 px-6 rounded-xl bg-saude-teal hover:bg-saude-tealLight text-white font-bold text-sm shadow-sm transition-all cursor-pointer">
+                                Gerar Protocolo de Solicitação
+                            </button>
+                            <a href="tel:+552733458388" class="py-3.5 px-5 rounded-xl bg-saude-surface hover:bg-slate-200/70 text-saude-navy border border-saude-border font-semibold text-sm text-center transition-all">
+                                Ligar (27) 3345-8388
+                            </a>
+                        </div>
+                    </form>
+
+                    <!-- Confirmação na Tela com Protocolo -->
+                    <div id="inline-confirmation" class="hidden mt-6 p-5 rounded-2xl bg-saude-amberSoft border border-saude-amber/40 space-y-2.5">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <span class="text-saude-navy font-bold text-sm">Solicitação Registrada na Tela</span>
+                            <span id="inline-protocol-badge" class="px-3 py-1 rounded-lg bg-saude-navy text-white font-mono text-xs font-bold"></span>
+                        </div>
+                        <p id="inline-summary-text" class="text-xs sm:text-sm text-saude-ink leading-relaxed"></p>
+                        <p class="text-xs text-saude-muted">
+                            Para confirmar disponibilidade de agenda e eventuais orientações de preparo, entre em contato pelo telefone <strong class="text-saude-navy">(27) 3345-8388</strong> ou e-mail <strong class="text-saude-navy">vitoria.es@amorsaude.com</strong> informando o número do protocolo.
+                        </p>
+                        <div class="pt-1 flex flex-wrap gap-3">
+                            <a id="inline-mailto-link" href="#" class="inline-flex items-center px-4 py-2 rounded-lg bg-saude-navy text-white text-xs font-semibold hover:bg-saude-navyDeep transition-colors">
+                                Enviar Solicitação por E-mail
+                            </a>
+                            <button type="button" onclick="resetInlineForm()" class="px-4 py-2 rounded-lg bg-white border border-saude-border text-saude-ink text-xs font-semibold hover:bg-saude-surface transition-colors cursor-pointer">
+                                Nova Solicitação
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dados de Contato & Localização no Google Maps -->
+                <div class="lg:col-span-5 space-y-6 reveal">
+                    <div class="p-6 sm:p-8 rounded-2xl bg-white border border-saude-border shadow-sm space-y-5">
+                        <h3 class="font-serif text-2xl font-bold text-saude-navy">Endereço e Canais Oficiais</h3>
+
+                        <div class="space-y-4 text-sm">
+                            <div class="p-4 rounded-xl bg-saude-surface border border-saude-border">
+                                <span class="block text-xs font-bold uppercase tracking-wider text-saude-teal">Endereço</span>
+                                <p class="text-saude-ink font-semibold mt-1">Rua Desembargador Ferreira Coelho, 305, Loja 01</p>
+                                <p class="text-saude-muted text-xs mt-0.5">Praia do Suá, Vitória - ES • CEP 29052-210</p>
+                            </div>
+
+                            <div class="p-4 rounded-xl bg-saude-surface border border-saude-border">
+                                <span class="block text-xs font-bold uppercase tracking-wider text-saude-teal">Telefone</span>
+                                <a href="tel:+552733458388" class="text-saude-ink hover:text-saude-teal font-semibold mt-1 block transition-colors">
+                                    (27) 3345-8388
+                                </a>
+                            </div>
+
+                            <div class="p-4 rounded-xl bg-saude-surface border border-saude-border">
+                                <span class="block text-xs font-bold uppercase tracking-wider text-saude-teal">E-mail</span>
+                                <a href="mailto:vitoria.es@amorsaude.com" class="text-saude-ink hover:text-saude-teal font-semibold mt-1 block break-all transition-colors">
+                                    vitoria.es@amorsaude.com
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Mapa Esquemático + Rota no Google Maps -->
+                        <div class="pt-1">
+                            <div class="rounded-2xl bg-saude-navy text-white p-5 space-y-3">
+                                <div class="flex items-center justify-between">
+                                    <span class="text-xs font-bold uppercase tracking-wider text-saude-amber">Praia do Suá • Vitória - ES</span>
+                                    <span class="text-xs text-slate-300">CEP 29052-210</span>
+                                </div>
+                                <p class="text-xs text-slate-200 leading-relaxed">
+                                    Rua Desembargador Ferreira Coelho, 305, Loja 01 — utilize o botão abaixo para abrir o trajeto diretamente no Google Maps.
+                                </p>
+                                <a href="https://www.google.com/maps/search/?api=1&query=Rua+Desembargador+Ferreira+Coelho+305+Praia+do+Sua+Vitoria+ES+29052-210" target="_blank" rel="noopener noreferrer" class="w-full py-3 px-4 rounded-xl bg-saude-teal hover:bg-saude-tealLight text-white font-semibold text-xs uppercase tracking-wider transition-all flex items-center justify-center gap-2">
+                                    <span>Abrir Rota no Google Maps</span>
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== RODAPÉ INSTITUCIONAL ==================== -->
+    <footer class="bg-saude-navy text-slate-200 pt-14 pb-10 border-t border-saude-navyDeep">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-10 border-b border-white/15">
+
+                <!-- Dados Oficiais da Empresa -->
+                <div class="lg:col-span-6 space-y-2.5">
+                    <h4 class="font-serif text-xl font-bold text-white">Amor Saúde Vitória</h4>
+                    <p class="text-xs text-slate-200 leading-relaxed">
+                        <strong class="text-white">Razão Social:</strong> AMOR SAÚDE VITÓRIA — CLÍNICA ODONTOLÓGICA E MÉDICA SANTA CECÍLIA LTDA
+                    </p>
+                    <p class="text-xs text-slate-200 leading-relaxed">
+                        <strong class="text-white">CNPJ:</strong> 08.454.443/0001-64 &nbsp;|&nbsp; <strong class="text-white">Início de Atividade:</strong> 10/11/2006
+                    </p>
+                    <p class="text-xs text-slate-200 leading-relaxed">
+                        <strong class="text-white">Endereço:</strong> Rua Desembargador Ferreira Coelho, 305, Loja 01, Praia do Suá, Vitória - ES, CEP 29052-210
+                    </p>
+                    <p class="text-xs text-slate-200 leading-relaxed">
+                        <strong class="text-white">Telefone:</strong> (27) 3345-8388 &nbsp;|&nbsp; <strong class="text-white">E-mail:</strong> vitoria.es@amorsaude.com
+                    </p>
+                </div>
+
+                <!-- Navegação -->
+                <div class="lg:col-span-3 space-y-3">
+                    <h4 class="font-serif text-base font-bold text-white">Navegação</h4>
+                    <ul class="space-y-2 text-xs sm:text-sm text-slate-300">
+                        <li><a href="#inicio" class="hover:text-saude-amber transition-colors">Início</a></li>
+                        <li><a href="#sobre" class="hover:text-saude-amber transition-colors">A Clínica</a></li>
+                        <li><a href="#especialidades" class="hover:text-saude-amber transition-colors">Especialidades &amp; Exames</a></li>
+                        <li><a href="#qualidade" class="hover:text-saude-amber transition-colors">Qualidade Assistencial</a></li>
+                        <li><a href="#contato" class="hover:text-saude-amber transition-colors">Contato &amp; Localização</a></li>
+                    </ul>
+                </div>
+
+                <!-- Ação Rápida -->
+                <div class="lg:col-span-3 space-y-3">
+                    <h4 class="font-serif text-base font-bold text-white">Atendimento</h4>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        Solicite horários para consultas, odontologia, exames complementares, ECG/EEG, imagem sem radiação ionizante, laboratório clínico, nutrição e acupuntura.
+                    </p>
+                    <button onclick="openBookingModal()" class="px-5 py-2.5 rounded-xl bg-saude-teal hover:bg-saude-tealLight text-white text-xs font-bold uppercase tracking-wider transition-all cursor-pointer">
+                        Solicitar Agendamento
+                    </button>
+                </div>
+            </div>
+
+            <!-- Nota Informativa / Agendamento e Copyright -->
+            <div class="pt-7 space-y-3 text-xs text-slate-300">
+                <p class="p-3.5 rounded-xl bg-white/5 border border-white/10 text-slate-200 leading-relaxed">
+                    <strong>Nota informativa:</strong> Este portal tem caráter informativo institucional e de solicitação prévia de agendamento. A geração de protocolo na tela não substitui avaliação médica ou odontológica presencial nem configura confirmação automática de vaga sem retorno da recepção da clínica. Em casos de urgência ou emergência médica, procure imediatamente um pronto-socorro ou serviço de emergência.
+                </p>
+                <div class="flex flex-col sm:flex-row items-center justify-between gap-3 pt-2 text-slate-400">
+                    <p>© 2026 AMOR SAÚDE VITÓRIA — CLÍNICA ODONTOLÓGICA E MÉDICA SANTA CECÍLIA LTDA • CNPJ 08.454.443/0001-64.</p>
+                    <p>Praia do Suá • Vitória - ES</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== MODAL DE SOLICITAÇÃO DE AGENDAMENTO ==================== -->
+    <div id="booking-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-saude-navyDeep/75 backdrop-blur-sm">
+        <div class="relative w-full max-w-lg rounded-2xl bg-white border border-saude-border p-6 sm:p-7 shadow-2xl max-h-[92vh] overflow-y-auto text-saude-ink">
+
+            <button onclick="closeBookingModal()" aria-label="Fechar janela de agendamento" class="absolute top-4 right-4 w-9 h-9 rounded-xl bg-saude-surface border border-saude-border text-saude-muted hover:text-saude-navy flex items-center justify-center cursor-pointer">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                </svg>
+            </button>
+
+            <span class="text-[11px] font-bold uppercase tracking-widest text-saude-teal block">Amor Saúde Vitória</span>
+            <h3 class="font-serif text-2xl font-bold text-saude-navy mt-0.5">Solicitar Agendamento</h3>
+            <p class="text-xs text-saude-muted mt-1 mb-5">Preencha os dados para registrar sua preferência de atendimento e gerar um protocolo.</p>
+
+            <form id="modal-booking-form" class="space-y-4" novalidate>
+                <div>
+                    <label for="modal-name" class="block text-xs font-semibold uppercase tracking-wider text-saude-muted mb-1">Nome do Paciente *</label>
+                    <input type="text" id="modal-name" required placeholder="Digite seu nome completo" class="w-full px-3.5 py-2.5 rounded-xl bg-saude-surface border border-saude-border text-saude-ink text-sm focus:outline-none focus:border-saude-teal">
+                </div>
+
+                <div>
+                    <label for="modal-phone" class="block text-xs font-semibold uppercase tracking-wider text-saude-muted mb-1">Telefone para Contato *</label>
+                    <input type="tel" id="modal-phone" required placeholder="(27) 99999-9999" class="w-full px-3.5 py-2.5 rounded-xl bg-saude-surface border border-saude-border text-saude-ink text-sm focus:outline-none focus:border-saude-teal">
+                </div>
+
+                <div>
+                    <label for="modal-service" class="block text-xs font-semibold uppercase tracking-wider text-saude-muted mb-1">Serviço ou Exame *</label>
+                    <select id="modal-service" required class="w-full px-3.5 py-2.5 rounded-xl bg-saude-surface border border-saude-border text-saude-ink text-sm focus:outline-none focus:border-saude-teal">
+                        <option value="Atividade Odontológica">Atividade Odontológica</option>
+                        <option value="Consultas Médicas Ambulatoriais">Consultas Médicas Ambulatoriais</option>
+                        <option value="Exames Complementares">Exames Complementares</option>
+                        <option value="Eletrocardiograma (ECG) e Eletroencefalograma (EEG)">Eletrocardiograma (ECG) e Eletroencefalograma (EEG)</option>
+                        <option value="Diagnóstico por Imagem Sem Radiação Ionizante">Diagnóstico por Imagem Sem Radiação Ionizante</option>
+                        <option value="Laboratório Clínico">Laboratório Clínico</option>
+                        <option value="Nutrição">Nutrição</option>
+                        <option value="Acupuntura">Acupuntura</option>
+                    </select>
+                </div>
+
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label for="modal-date" class="block text-xs font-semibold uppercase tracking-wider text-saude-muted mb-1">Data Preferencial *</label>
+                        <input type="date" id="modal-date" required class="w-full px-3 py-2.5 rounded-xl bg-saude-surface border border-saude-border text-saude-ink text-sm focus:outline-none focus:border-saude-teal">
+                    </div>
+                    <div>
+                        <label for="modal-shift" class="block text-xs font-semibold uppercase tracking-wider text-saude-muted mb-1">Turno *</label>
+                        <select id="modal-shift" required class="w-full px-3 py-2.5 rounded-xl bg-saude-surface border border-saude-border text-saude-ink text-sm focus:outline-none focus:border-saude-teal">
+                            <option value="Manhã">Manhã</option>
+                            <option value="Tarde">Tarde</option>
+                            <option value="Qualquer turno disponível">Qualquer turno</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div>
+                    <label for="modal-notes" class="block text-xs font-semibold uppercase tracking-wider text-saude-muted mb-1">Observações (opcional)</label>
+                    <input type="text" id="modal-notes" placeholder="Ex: preparo de exame ou dúvida" class="w-full px-3.5 py-2.5 rounded-xl bg-saude-surface border border-saude-border text-saude-ink text-sm focus:outline-none focus:border-saude-teal">
+                </div>
+
+                <div id="modal-error" class="hidden p-3 rounded-xl bg-red-50 border border-red-200 text-red-700 text-xs font-medium"></div>
+
+                <button type="button" onclick="handleBookingSubmit('modal')" class="w-full py-3.5 px-5 rounded-xl bg-saude-teal hover:bg-saude-tealLight text-white font-bold text-sm shadow-sm transition-all cursor-pointer">
+                    Gerar Protocolo de Solicitação
+                </button>
+            </form>
+
+            <!-- Resultado do Protocolo no Modal -->
+            <div id="modal-confirmation" class="hidden mt-5 p-4 rounded-xl bg-saude-amberSoft border border-saude-amber/40 space-y-2.5">
+                <div class="flex items-center justify-between gap-2">
+                    <span class="text-saude-navy font-bold text-sm">Protocolo Gerado!</span>
+                    <span id="modal-protocol-badge" class="px-2.5 py-1 rounded bg-saude-navy text-white font-mono text-xs font-bold"></span>
+                </div>
+                <p id="modal-summary-text" class="text-xs text-saude-ink leading-relaxed"></p>
+                <p class="text-[11px] text-saude-muted">
+                    Confirmação sujeita à disponibilidade da agenda da clínica. Contato: (27) 3345-8388 • vitoria.es@amorsaude.com
+                </p>
+                <a id="modal-mailto-link" href="#" class="block w-full text-center py-2.5 rounded-xl bg-saude-navy hover:bg-saude-navyDeep text-white font-semibold text-xs transition-colors">
+                    Enviar Solicitação por E-mail
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== SCRIPTS INTERATIVOS ==================== -->
+    <script>
+        const CLINIC_EMAIL = 'vitoria.es@amorsaude.com';
+
+        // 1. Inicializar datas mínimas para hoje
+        document.addEventListener('DOMContentLoaded', () => {
+            const today = new Date().toISOString().split('T')[0];
+            const inlineDate = document.getElementById('inline-date');
+            const modalDate = document.getElementById('modal-date');
+            if (inlineDate) {
+                inlineDate.min = today;
+                inlineDate.value = today;
+            }
+            if (modalDate) {
+                modalDate.min = today;
+                modalDate.value = today;
+            }
+
+            initScrollReveal();
+        });
+
+        // 2. Menu Mobile
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIconOpen = document.getElementById('menu-icon-open');
+        const menuIconClose = document.getElementById('menu-icon-close');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.contains('hidden');
+            if (isHidden) {
+                mobileMenu.classList.remove('hidden');
+                menuIconOpen.classList.add('hidden');
+                menuIconClose.classList.remove('hidden');
+            } else {
+                closeMobileMenu();
+            }
+        });
+
+        function closeMobileMenu() {
+            mobileMenu.classList.add('hidden');
+            menuIconOpen.classList.remove('hidden');
+            menuIconClose.classList.add('hidden');
+        }
+
+        // 3. Filtro de Especialidades e Exames
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const specialtyCards = document.querySelectorAll('.specialty-card');
+
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterButtons.forEach(b => {
+                    b.classList.remove('bg-saude-navy', 'text-white', 'shadow-sm');
+                    b.classList.add('bg-white', 'text-saude-ink', 'border', 'border-saude-border');
+                });
+                btn.classList.remove('bg-white', 'text-saude-ink', 'border', 'border-saude-border');
+                btn.classList.add('bg-saude-navy', 'text-white', 'shadow-sm');
+
+                const selectedCategory = btn.getAttribute('data-filter');
+
+                specialtyCards.forEach(card => {
+                    const cardCategory = card.getAttribute('data-category');
+                    if (selectedCategory === 'all' || cardCategory === selectedCategory) {
+                        card.style.display = 'flex';
+                        setTimeout(() => {
+                            card.style.opacity = '1';
+                            card.style.transform = 'translateY(0)';
+                        }, 20);
+                    } else {
+                        card.style.opacity = '0';
+                        card.style.transform = 'translateY(10px)';
+                        setTimeout(() => {
+                            card.style.display = 'none';
+                        }, 200);
+                    }
+                });
+            });
+        });
+
+        // 4. Modal de Agendamento
+        const bookingModal = document.getElementById('booking-modal');
+        const modalServiceSelect = document.getElementById('modal-service');
+
+        function openBookingModal(preselectedService = null) {
+            if (preselectedService && modalServiceSelect) {
+                for (let i = 0; i < modalServiceSelect.options.length; i++) {
+                    if (modalServiceSelect.options[i].value === preselectedService) {
+                        modalServiceSelect.selectedIndex = i;
+                        break;
+                    }
+                }
+            }
+            document.getElementById('modal-error').classList.add('hidden');
+            document.getElementById('modal-confirmation').classList.add('hidden');
+            bookingModal.classList.remove('hidden');
+            bookingModal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeBookingModal() {
+            bookingModal.classList.add('hidden');
+            bookingModal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        bookingModal.addEventListener('click', (e) => {
+            if (e.target === bookingModal) closeBookingModal();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && !bookingModal.classList.contains('hidden')) {
+                closeBookingModal();
+            }
+        });
+
+        // 5. Máscara telefônica
+        function applyPhoneMask(input) {
+            if (!input) return;
+            input.addEventListener('input', (e) => {
+                let digits = e.target.value.replace(/\D/g, '');
+                if (digits.length > 11) digits = digits.slice(0, 11);
+                if (digits.length > 6) {
+                    e.target.value = `(${digits.slice(0, 2)}) ${digits.slice(2, 7)}-${digits.slice(7)}`;
+                } else if (digits.length > 2) {
+                    e.target.value = `(${digits.slice(0, 2)}) ${digits.slice(2)}`;
+                } else if (digits.length > 0) {
+                    e.target.value = `(${digits}`;
+                }
+            });
+        }
+        applyPhoneMask(document.getElementById('inline-phone'));
+        applyPhoneMask(document.getElementById('modal-phone'));
+
+        // 6. Validação e geração de protocolo
+        function formatDateBR(dateStr) {
+            if (!dateStr) return '';
+            const parts = dateStr.split('-');
+            return `${parts[2]}/${parts[1]}/${parts[0]}`;
+        }
+
+        function handleBookingSubmit(source) {
+            const nameEl = document.getElementById(`${source}-name`);
+            const phoneEl = document.getElementById(`${source}-phone`);
+            const serviceEl = document.getElementById(`${source}-service`);
+            const dateEl = document.getElementById(`${source}-date`);
+            const shiftEl = document.getElementById(`${source}-shift`);
+            const notesEl = document.getElementById(`${source}-notes`);
+            const errorBox = document.getElementById(`${source}-error`);
+            const confirmBox = document.getElementById(`${source}-confirmation`);
+
+            const name = nameEl.value.trim();
+            const phone = phoneEl.value.trim();
+            const service = serviceEl.value;
+            const dateRaw = dateEl.value;
+            const shift = shiftEl.value;
+            const notes = notesEl ? notesEl.value.trim() : '';
+
+            if (!name || name.length < 2) {
+                errorBox.textContent = 'Informe o nome completo do paciente.';
+                errorBox.classList.remove('hidden');
+                nameEl.focus();
+                return;
+            }
+            if (!phone || phone.replace(/\D/g, '').length < 10) {
+                errorBox.textContent = 'Informe um telefone válido com DDD para contato.';
+                errorBox.classList.remove('hidden');
+                phoneEl.focus();
+                return;
+            }
+            if (!dateRaw) {
+                errorBox.textContent = 'Selecione a data preferencial para o atendimento.';
+                errorBox.classList.remove('hidden');
+                dateEl.focus();
+                return;
+            }
+
+            errorBox.classList.add('hidden');
+
+            const formattedDate = formatDateBR(dateRaw);
+            const protocol = 'ASV-' + Math.floor(100000 + Math.random() * 900000);
+
+            const subject = encodeURIComponent(`Solicitação de Agendamento [${protocol}] - ${service}`);
+            const bodyLines = [
+                `Protocolo: ${protocol}`,
+                `Paciente: ${name}`,
+                `Telefone: ${phone}`,
+                `Serviço/Exame: ${service}`,
+                `Data preferencial: ${formattedDate}`,
+                `Turno: ${shift}`,
+                notes ? `Observações: ${notes}` : null,
+                `Unidade: Rua Desembargador Ferreira Coelho, 305, Loja 01 - Praia do Suá, Vitória/ES`
+            ].filter(Boolean).join('\n');
+
+            const mailtoUrl = `mailto:${CLINIC_EMAIL}?subject=${subject}&body=${encodeURIComponent(bodyLines)}`;
+
+            document.getElementById(`${source}-protocol-badge`).textContent = protocol;
+            document.getElementById(`${source}-summary-text`).innerHTML =
+                `Solicitação registrada para <strong>${name}</strong> (${phone}) referente a <strong>${service}</strong>, data preferencial <strong>${formattedDate}</strong> no turno da <strong>${shift.toLowerCase()}</strong>${notes ? ` — <em>${notes}</em>` : ''}.`;
+            document.getElementById(`${source}-mailto-link`).href = mailtoUrl;
+            confirmBox.classList.remove('hidden');
+        }
+
+        function resetInlineForm() {
+            document.getElementById('inline-booking-form').reset();
+            const today = new Date().toISOString().split('T')[0];
+            document.getElementById('inline-date').value = today;
+            document.getElementById('inline-confirmation').classList.add('hidden');
+            document.getElementById('inline-error').classList.add('hidden');
+        }
+
+        // 7. Revelação suave ao rolar
+        function initScrollReveal() {
+            const reveals = document.querySelectorAll('.reveal');
+            if (!('IntersectionObserver' in window)) {
+                reveals.forEach(el => el.classList.add('active'));
+                return;
+            }
+
+            const observer = new IntersectionObserver((entries, obs) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        obs.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.1,
+                rootMargin: '0px 0px -30px 0px'
+            });
+
+            reveals.forEach(el => observer.observe(el));
+        }
+    </script>
+</body>
+</html>
